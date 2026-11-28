@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PUFF · Microwave CAD</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="runtime/emulators.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">PUFF<span>2.1</span></div>
+      <h1>Microwave CAD</h1>
+      <a href="manual.pdf" target="_blank" rel="noopener"
+        >Reference manual ↗</a
+      >
+    </header>
+    <main>
+      <section class="panel" aria-label="Circuit workbench">
+        <div class="toolbar">
+          <label
+            >Circuit
+            <select id="circuit">
+              <option value="bpf.puf">Bandpass filter</option>
+              <option value="chebylc.puf">Chebyshev LC filter</option>
+              <option value="amp.puf">Amplifier</option>
+              <option value="setup.puf">Blank board</option>
+            </select></label
+          >
+          <div class="actions">
+            <button id="open">Open files…</button
+            ><input
+              id="upload"
+              hidden
+              type="file"
+              multiple
+              accept=".puf,.dev"
+            /><button id="save">Export circuit</button>
+          </div>
+        </div>
+        <div class="monitor">
+          <canvas
+            id="screen"
+            width="640"
+            height="480"
+            tabindex="0"
+            aria-label="Interactive PUFF display. Use F1 through F4 to switch windows and F10 for context help."
+          ></canvas>
+        </div>
+        <div class="keybar" aria-label="Workbench commands">
+          <button data-key="F1"><kbd>F1</kbd> Layout</button
+          ><button data-key="F2"><kbd>F2</kbd> Plot</button
+          ><button data-key="F3"><kbd>F3</kbd> Parts</button
+          ><button data-key="F4"><kbd>F4</kbd> Board</button
+          ><button id="analyze"><kbd>P</kbd> Analyze</button
+          ><button data-key="F10"><kbd>F10</kbd> Help</button>
+        </div>
+      </section>
+      <footer>
+        <span id="status" role="status">Starting PUFF…</span
+        ><button id="restart" hidden>Restart circuit</button>
+        <details>
+          <summary>Keyboard guide</summary>
+          <p>
+            Focus the display to type. In Layout, press a part letter and an
+            arrow to place it. Shift + arrow erases. Use 1–4 for ports and = for
+            ground.
+          </p>
+          <p>
+            In Plot, press P to analyze. Page Up and Page Down move the marker.
+            In Parts or Board, use the arrows to select a field and type to
+            edit. F10 shows the commands for the active window.
+          </p>
+          <p>
+            Open a .puf circuit together with any external .dev files it
+            references. Export before switching circuits or closing the tab.
+          </p>
+        </details>
+      </footer>
+    </main>
+  </body>
+</html>
