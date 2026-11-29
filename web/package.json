@@ -1,6 +1,7 @@
 {
   "name": "puff-web",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": { "start": "python3 -m http.server --bind 127.0.0.1 --directory dist 8080", "test": "node --test tests/parity.test.js" },
   "devDependencies": { "playwright-core": "1.58.2" }

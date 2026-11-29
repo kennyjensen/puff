@@ -19,3 +19,7 @@ JavaScript connects the browser keyboard, canvas, and local files to the origina
 Run `npm ci` and `npx playwright-core install chromium`, then `npm test`. To use a preinstalled Chromium executable, set `CHROME_BIN` to its path. The tests start a temporary local server, remove the saved S-parameter table from each input, load the circuit in Chromium, run PUFF's solver, and check the downloaded sweep against the original tables.
 
 The three reference circuits cover 203 frequency points and 407 complex S-parameters. Comparisons require equality at the precision of the original exports, except for the amplifier's two near-zero DC transmission magnitudes, which use an absolute tolerance of 1e-12. A fourth test enters a series resistor through the keyboard editor and checks S11 = 1/3 and S21 = 2/3 across 200 frequencies, to the five decimals written by PUFF.
+
+## Licensing
+
+The [MIT License](../LICENSE) covers the original web code. The [component notices](dist/licenses.html) identify the PUFF and emulator licenses, source releases, and manual credits. The vendored Linux sources target Free Pascal on Linux. The corresponding source for the shipped DOS executable and overlay still needs to be verified against the original PUFF 2.1 distribution disk.
