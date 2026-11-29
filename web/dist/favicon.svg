@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>PUFF Smith chart</title>
+  <rect width="32" height="32" rx="6" fill="#080b0d"/>
+  <g fill="none" stroke="#60e673" stroke-width="1.6">
+    <path d="M3 16h26 M16 3a13 13 0 0 0 13 13 M16 29a13 13 0 0 1 13-13"/>
+    <circle cx="22.5" cy="16" r="6.5"/>
+    <circle cx="16" cy="16" r="13" stroke-width="2"/>
+  </g>
+</svg>
