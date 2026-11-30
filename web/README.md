@@ -1,6 +1,6 @@
 # PUFF for the browser
 
-Serve the static files with `npm start` from this directory, then open http://127.0.0.1:8080. Python 3 is the only runtime dependency for this local server. The browser loads every application asset from the same origin. Circuit files stay in the browser.
+Serve the static files with `npm start` from this directory, then open http://127.0.0.1:8080. Python 3 is the only runtime dependency for this local server. The simulator assets are served locally. Both pages load Google Analytics for site usage measurement. Circuit files stay in the browser.
 
 The workspace opens on the original bandpass filter example. Focus the display for keyboard input. F1–F4 select Layout, Plot, Parts, and Board. F10 shows context help. Choose **Analyze** to run a fresh frequency sweep and wait for PUFF to display the elapsed time. **Export circuit** writes the current design and available sweep data in PUFF's own file format. Include referenced .dev files when opening your own circuit. Export edits before changing circuits or leaving the page.
 
